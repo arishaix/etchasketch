@@ -1,0 +1,19 @@
+#container {
+   display: flex;
+   flex-wrap: wrap;
+   background-color: rgb(194, 140, 194);
+   height: 400px;
+   width: 400px;
+}
+
+.box {
+    border: 1px solid black;
+    background-color: bisque;
+    box-sizing: border-box;
+    height:25px;
+    width: 25px;
+}
+
+.box:hover{
+    background-color: plum;
+}
